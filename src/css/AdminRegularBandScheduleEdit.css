@@ -1,0 +1,80 @@
+.admin-band-edit-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+.admin-band-edit-title {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.admin-band-edit-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.admin-band-edit-form-group label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.admin-band-edit-form-group input,
+.admin-band-edit-form-group textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.admin-band-edit-form-group textarea {
+  resize: vertical;
+}
+
+.required {
+  margin-left: 8px;
+  color: #dc3545;
+  font-size: 12px;
+}
+
+.admin-band-edit-error {
+  margin-bottom: 20px;
+  padding: 12px;
+  color: #dc3545;
+  background-color: #f8d7da;
+  border-radius: 5px;
+}
+
+.admin-band-edit-submit-button,
+.admin-band-edit-back-button {
+  padding: 11px 22px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-band-edit-submit-button {
+  background-color: #198754;
+}
+
+.admin-band-edit-submit-button:hover {
+  background-color: #157347;
+}
+
+.admin-band-edit-submit-button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.admin-band-edit-back-button {
+  background-color: #6c757d;
+}
+
+.admin-band-edit-back-button:hover {
+  background-color: #5c636a;
+}

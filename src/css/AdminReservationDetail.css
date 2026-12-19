@@ -1,0 +1,232 @@
+.admin-detail-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.admin-detail-container h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #333;
+}
+
+.admin-detail-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.admin-detail-row {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px 10px;
+  border-bottom: 1px solid #eee;
+  gap: 20px;
+}
+
+.admin-detail-row:last-child {
+  border-bottom: none;
+}
+
+.admin-detail-label {
+  width: 130px;
+  flex-shrink: 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.admin-detail-row > span:last-child {
+  overflow-wrap: anywhere;
+}
+
+.admin-status {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.admin-status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.admin-status-confirmed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.admin-status-rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.admin-status-cancelled {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+.admin-detail-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.admin-back-button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #6c757d;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-back-button:hover {
+  background-color: #5a6268;
+}
+
+.admin-detail-error {
+  color: #dc3545;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .admin-detail-container {
+    margin: 20px auto;
+    padding: 12px;
+  }
+
+  .admin-detail-card {
+    padding: 15px;
+  }
+
+  .admin-detail-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .admin-detail-label {
+    width: auto;
+  }
+}
+
+/* 承認ボタン */
+.admin-approve-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  background-color: #28a745;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-approve-button:hover {
+  background-color: #218838;
+}
+
+/* 却下ボタン */
+.admin-reject-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  background-color: #dc3545;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-reject-button:hover {
+  background-color: #c82333;
+}
+
+/* 操作ボタン */
+.admin-detail-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+/* ダイアログ背景 */
+.admin-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+/* 確認ダイアログ */
+.admin-confirm-dialog {
+  width: 90%;
+  max-width: 420px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.admin-confirm-dialog h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.admin-confirm-dialog p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* ダイアログ内ボタン */
+.admin-dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.admin-dialog-buttons button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* キャンセル */
+.admin-dialog-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* 承認確定 */
+.admin-dialog-approve {
+  background-color: #28a745;
+  color: white;
+}
+
+/* 却下確定 */
+.admin-dialog-reject {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* 処理中・無効ボタン */
+.admin-detail-buttons button:disabled,
+.admin-dialog-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

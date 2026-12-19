@@ -1,0 +1,134 @@
+/* ユーザー一覧画面全体 */
+.admin-users-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+}
+
+/* タイトル */
+.admin-users-title {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333333;
+  text-align: center;
+}
+
+/* 登録ユーザー数 */
+.admin-users-count {
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* テーブル外枠 */
+.admin-users-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* ユーザー一覧テーブル */
+.admin-users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+/* テーブル見出し・セル */
+.admin-users-table th,
+.admin-users-table td {
+  padding: 14px 12px;
+  border: 1px solid #dddddd;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* テーブル見出し */
+.admin-users-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* テーブル行 */
+.admin-users-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* 行のマウスオーバー */
+.admin-users-table tbody tr:hover {
+  background-color: #eef5ff;
+}
+
+/* 有効アカウント */
+.admin-user-enabled {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 5px;
+  background-color: #e2f5e9;
+  color: #198754;
+  font-weight: bold;
+}
+
+/* 無効アカウント */
+.admin-user-disabled {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 5px;
+  background-color: #fce4e4;
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* ユーザー情報がない場合 */
+.admin-users-message {
+  margin: 30px 0;
+  text-align: center;
+  color: #666666;
+}
+
+/* エラーメッセージ */
+.admin-users-error {
+  margin: 20px 0;
+  color: #dc3545;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* 管理者トップに戻るボタン */
+.admin-users-back-button {
+  display: block;
+  margin: 35px auto 0;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  background-color: #555555;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ボタンのマウスオーバー */
+.admin-users-back-button:hover {
+  background-color: #333333;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 768px) {
+  .admin-users-container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .admin-users-title {
+    font-size: 23px;
+  }
+
+  .admin-users-table th,
+  .admin-users-table td {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,77 @@
+.admin-reservation-edit {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.admin-reservation-edit h2 {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.admin-edit-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.admin-edit-form-group label {
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.admin-edit-form-group input,
+.admin-edit-form-group textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.admin-edit-form-group textarea {
+  resize: vertical;
+}
+
+.admin-edit-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.admin-edit-buttons button {
+  min-width: 120px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.admin-edit-buttons button[type="submit"] {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+.admin-edit-buttons button[type="button"] {
+  background-color: #777;
+  color: #fff;
+}
+
+.admin-edit-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-edit-error {
+  margin-bottom: 20px;
+  padding: 10px;
+  color: #c62828;
+  background-color: #ffebee;
+  border-radius: 4px;
+}

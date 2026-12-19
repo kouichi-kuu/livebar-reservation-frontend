@@ -1,0 +1,144 @@
+.reservation-edit {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.reservation-edit h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.edit-description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.reservation-edit-form {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.edit-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.edit-form-group label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.edit-form-group label span {
+  color: #dc2626;
+}
+
+.edit-form-group input,
+.edit-form-group textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.edit-form-group input:focus,
+.edit-form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.edit-form-group input:disabled {
+  background-color: #eee;
+  cursor: not-allowed;
+}
+
+.edit-form-group textarea {
+  resize: vertical;
+}
+
+.edit-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.edit-submit-button,
+.edit-back-button,
+.reservation-edit > button {
+  padding: 11px 24px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.edit-submit-button {
+  background-color: #2563eb;
+}
+
+.edit-submit-button:hover {
+  background-color: #1d4ed8;
+}
+
+.edit-back-button,
+.reservation-edit > button {
+  background-color: #444;
+}
+
+.edit-back-button:hover,
+.reservation-edit > button:hover {
+  background-color: #666;
+}
+
+.edit-error-message {
+  text-align: center;
+  color: #dc2626;
+  margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+  .reservation-edit {
+    margin: 20px auto;
+    padding: 12px;
+  }
+
+  .reservation-edit-form {
+    padding: 18px;
+  }
+
+  .edit-buttons {
+    flex-direction: column;
+  }
+
+  .edit-buttons button {
+    width: 100%;
+  }
+}
+
+/* 更新ボタンの無効化 */
+.edit-submit-button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* フォーム内の更新エラー */
+.edit-error-message {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border: 1px solid #ef9a9a;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-size: 14px;
+}

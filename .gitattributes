@@ -1,0 +1,17 @@
+# テキストファイルの改行コードをLFに統一
+* text=auto eol=lf
+
+# Windows用スクリプト
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# バイナリファイル
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

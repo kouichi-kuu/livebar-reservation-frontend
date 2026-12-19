@@ -1,0 +1,151 @@
+/* 予約画面全体 */
+.reservation-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* 予約フォーム */
+.reservation-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 35px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.reservation-card h1 {
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 25px;
+  color: #333333;
+}
+
+.reservation-description {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 必須マーク */
+.required-mark {
+  color: #e53935;
+  font-weight: bold;
+}
+
+/* 入力項目 */
+.reservation-form-group {
+  margin-bottom: 22px;
+}
+
+.reservation-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333333;
+  font-size: 15px;
+}
+
+.reservation-form-group input,
+.reservation-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.reservation-form-group input:focus,
+.reservation-form-group textarea:focus {
+  outline: none;
+  border-color: #4285f4;
+  box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.15);
+}
+
+.reservation-form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* 入力エラー */
+.reservation-form-group input[aria-invalid="true"] {
+  border-color: #e53935;
+}
+
+.reservation-error {
+  margin-top: 6px;
+  color: #e53935;
+  font-size: 13px;
+}
+
+/* ボタン */
+.reservation-button-area {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.reservation-back-button,
+.reservation-submit-button {
+  min-height: 45px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.reservation-back-button {
+  width: 30%;
+  background-color: #777777;
+  color: #ffffff;
+}
+
+.reservation-submit-button {
+  flex: 1;
+  background-color: #1976d2;
+  color: #ffffff;
+}
+
+.reservation-back-button:hover {
+  background-color: #555555;
+}
+
+.reservation-submit-button:hover {
+  background-color: #125ca5;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  .reservation-container {
+    padding: 20px 12px;
+  }
+
+  .reservation-card {
+    padding: 22px 18px;
+  }
+
+  .reservation-card h1 {
+    font-size: 21px;
+  }
+
+  .reservation-button-area {
+    flex-direction: column-reverse;
+  }
+
+  .reservation-back-button,
+  .reservation-submit-button {
+    width: 100%;
+    min-height: 48px;
+  }
+}

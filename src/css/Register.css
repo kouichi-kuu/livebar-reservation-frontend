@@ -1,0 +1,134 @@
+/* 画面全体 */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f5f7fa;
+}
+
+/* 登録フォーム */
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* タイトル */
+.register-card h1 {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 26px;
+  color: #333333;
+}
+
+/* 説明文 */
+.register-card p {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #666666;
+  font-size: 14px;
+}
+
+/* 入力項目 */
+.register-form-group {
+  margin-bottom: 20px;
+}
+
+/* ラベル */
+.register-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333333;
+}
+
+/* 入力欄 */
+.register-form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+/* 入力欄フォーカス時 */
+.register-form-group input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* 登録ボタン */
+.register-button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* ボタンホバー時 */
+.register-button:hover {
+  background-color: #0056b3;
+}
+
+/* ログインリンク */
+.register-login-link {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 14px;
+  color: #666666;
+}
+
+.register-login-link a {
+  margin-left: 5px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+
+  .register-card h1 {
+    font-size: 22px;
+  }
+}
+
+/* 入力エラー */
+.register-error {
+  margin-top: 6px !important;
+  margin-bottom: 0 !important;
+  text-align: left !important;
+  color: #dc3545 !important;
+  font-size: 13px !important;
+}
+
+/* 入力エラーがある場合の入力欄 */
+.register-form-group input[aria-invalid="true"] {
+  border-color: #dc3545;
+}
+
+/* 入力エラー時のフォーカス */
+.register-form-group input[aria-invalid="true"]:focus {
+  border-color: #dc3545;
+}

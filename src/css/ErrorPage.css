@@ -1,0 +1,72 @@
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #f5f6f8;
+}
+
+.error-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.error-code {
+  margin: 0 0 10px;
+  color: #d9534f;
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.error-container h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333333;
+}
+
+.error-message {
+  margin-bottom: 30px;
+  color: #666666;
+  line-height: 1.8;
+}
+
+.error-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.error-buttons button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333333;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.error-buttons button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  .error-container {
+    padding: 30px 20px;
+  }
+
+  .error-container h1 {
+    font-size: 20px;
+  }
+
+  .error-buttons {
+    flex-direction: column;
+  }
+}

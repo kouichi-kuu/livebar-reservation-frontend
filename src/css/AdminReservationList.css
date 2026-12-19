@@ -1,0 +1,145 @@
+.admin-reservations-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.admin-reservations-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.admin-reservations-count {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.admin-reservations-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-reservations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.admin-reservations-table th,
+.admin-reservations-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.admin-reservations-table th {
+  background-color: #f2f4f7;
+  font-weight: bold;
+}
+
+.admin-reservations-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* 予約状態 */
+.admin-reservation-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.admin-status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.admin-status-confirmed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.admin-status-rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.admin-status-cancelled {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+/* 詳細ボタン */
+.admin-detail-button {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-detail-button:hover {
+  background-color: #0056b3;
+}
+
+/* 管理者トップに戻るボタン */
+.admin-reservations-back-button {
+  display: block;
+  margin: 30px auto;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  background-color: #6c757d;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-reservations-back-button:hover {
+  background-color: #545b62;
+}
+
+/* エラー表示 */
+.admin-reservation-error {
+  text-align: center;
+  color: red;
+  margin: 30px;
+}
+
+.admin-reservations-message {
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 768px) {
+  .admin-reservations-container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .admin-reservations-title {
+    font-size: 23px;
+  }
+
+  .admin-reservations-table th,
+  .admin-reservations-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
+/* 承認・却下完了メッセージ */
+.admin-reservation-success {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  color: #155724;
+  font-weight: bold;
+}
